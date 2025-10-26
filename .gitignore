@@ -1,0 +1,11 @@
+# Node.js dependencies
+frontend/node_modules
+
+# Firebase secrets
+frontend/src/firebase.js
+
+# Vite build output
+frontend/dist
+
+# Local environment files
+.env*
